@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Devine 👋  
 
-<!--
-**frozenlegacy495/frozenlegacy495** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m currently studying **Electronic & Electrical Engineering** and building skills in **Backend Development** through Boot.dev.  
+I’m also passionate about **fitness and wellbeing** 🏋️‍♀️ and love applying discipline and focus to everything I do.  
 
-Here are some ideas to get you started:
+## 🔧 Technologies & Tools  
+- Python  
+- SQL & Databases  
+- APIs & Backend Development  
+- Git & GitHub  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Current Projects  
+- Expense Tracker App (Python + SQLite)  
+- Simple To-Do List App  
+- Blog API (coming soon!)  
+
+## 🌱 Learning Journey  
+Right now, I’m focused on:  
+- Building backend projects to strengthen my portfolio  
+- Exploring data analysis with Python & Pandas  
+
+## 📫 How to Reach Me  
+- [Email](ditaloye03@gmail.com) 
+
+
+
